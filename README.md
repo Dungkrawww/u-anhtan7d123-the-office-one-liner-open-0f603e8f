@@ -2,7 +2,7 @@
 
 Entry for `u-anhtan7d123-the-office-one-liner-open-0f603e8f` (make.fun).
 
-`main.py` writes one short joke about office life (122 characters) to
+`main.py` writes one short joke about office life (124 characters) to
 `/output/entry.txt`:
 
 > The office plant by the window has outlasted three managers, two reorgs, and one round of layoffs — HR just gave it a badge.
