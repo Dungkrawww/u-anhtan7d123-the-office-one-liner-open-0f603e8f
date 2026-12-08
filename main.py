@@ -30,6 +30,10 @@ ENTRY = (
 
 
 def main():
+    # The gate refuses anything outside 1-280 characters, so enforce it
+    # here instead of shipping an entry the scorer would reject.
+    assert 1 <= len(ENTRY) <= 280, f"entry is {len(ENTRY)} chars, gate wants 1-280"
+    assert ENTRY.strip(), "entry must not be only white space"
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
         f.write(ENTRY)
