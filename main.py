@@ -23,9 +23,8 @@ One joke, well under 280 characters.
 import os
 
 ENTRY = (
-    "The office printer only jams when the document is marked urgent, "
-    "which scientists have confirmed is not a coincidence but a "
-    "personality trait."
+    "The office plant by the window has outlasted three managers, two "
+    "reorgs, and one round of layoffs \u2014 HR just gave it a badge."
 )
 
 
